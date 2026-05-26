@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <title>Premium ITI Front Page 2026</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Mukta:wght@400;700&family=Playfair+Display:wght@700&display=swap');
+
+        body {
+            background-color: #e0e0e0;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* A4 Page Styling */
+        .page {
+            width: 210mm;
+            height: 297mm;
+            background: #fff;
+            background-image: radial-gradient(#fff9e6 1px, transparent 1px);
+            background-size: 20px 20px; /* Subtle background pattern */
+            border: 20px solid #c0392b; /* Bold Red Border */
+            outline: 5px solid #ffd700; /* Gold Outline */
+            outline-offset: -15px;
+            box-sizing: border-box;
+            position: relative;
+            padding: 40px;
+            box-shadow: 0 0 50px rgba(0,0,0,0.5);
+            font-family: 'Mukta', sans-serif;
+        }
+
+        /* Corner Designs (Mandana Art feel) */
+        .page::before {
+            content: "✿";
+            position: absolute;
+            top: 10px; left: 10px;
+            color: #ffd700; font-size: 40px;
+        }
+
+        /* Header Section */
+        .header {
+            text-align: center;
+            border-bottom: 3px double #ffd700;
+            padding-bottom: 20px;
+        }
+
+        .header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            color: #c0392b;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .header h2 {
+            font-size: 26px;
+            margin: 10px 0;
+            color: #8e2b1f;
+        }
+
+        .location {
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+            background: #ffd700;
+            display: inline-block;
+            padding: 2px 20px;
+            border-radius: 5px;
+        }
+
+        /* Logo and Session */
+        .logo-section {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin: 30px 0;
+        }
+
+        .logo-section img {
+            width: 140px;
+            filter: drop-shadow(2px 4px 6px rgba(0,0,0,0.2));
+        }
+
+        .session-badge {
+            border: 2px solid #c0392b;
+            padding: 10px 20px;
+            border-radius: 10px;
+            background: #fff;
+        }
+
+        .session-badge span {
+            display: block;
+            font-weight: bold;
+            color: #c0392b;
+        }
+
+        /* Project Title Card */
+        .title-card {
+            background: linear-gradient(135deg, #c0392b 0%, #8e2b1f 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 20px 0;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            border: 3px solid #ffd700;
+        }
+
+        .title-card h3 {
+            font-size: 32px;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        /* Student Info Table */
+        .info-container {
+            margin-top: 40px;
+        }
+
+        .info-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0 15px;
+        }
+
+        .info-table td {
+            font-size: 22px;
+            padding: 10px;
+        }
+
+        .label {
+            color: #c0392b;
+            font-weight: bold;
+            width: 40%;
+            text-align: right;
+            padding-right: 20px !important;
+        }
+
+        .value {
+            border-bottom: 2px solid #ffd700;
+            color: #222;
+            font-weight: bold;
+            text-align: left;
+        }
+
+        /* Footer */
+        .footer {
+            position: absolute;
+            bottom: 60px;
+            width: calc(100% - 80px);
+            display: flex;
+            justify-content: space-between;
+            padding: 0 20px;
+        }
+
+        .sig-box {
+            text-align: center;
+            width: 200px;
+        }
+
+        .sig-line {
+            border-top: 2px solid #333;
+            margin-bottom: 5px;
+        }
+
+        .slogan {
+            position: absolute;
+            bottom: 25px;
+            left: 0;
+            right: 0;
+            text-align: center;
+            font-style: italic;
+            font-size: 20px;
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        /* Print Optimization */
+        @media print {
+            body { background: none; }
+            .page { box-shadow: none; border: 20px solid #c0392b !important; -webkit-print-color-adjust: exact; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page">
+        <!-- Header -->
+        <div class="header">
+            <h1>Government Industrial Training Institute</h1>
+            <h2>राजकीय औद्योगिक प्रशिक्षण संस्थान</h2>
+            <div class="location">BHILWARA (RAJASTHAN)</div>
+        </div>
+
+        <div class="logo-section">
+            <div class="session-badge">
+                <span>ACADEMIC SESSION</span>
+                <span style="font-size: 24px;">2025 - 2026</span>
+            </div>
+            <img src="it.png"ITI Logo">
+        </div>
+
+        <!-- Title -->
+        <div class="title-card">
+            <p style="margin:0; font-size: 18px; color: #ffd700; text-transform: uppercase;">Practical Project Work On</p>
+            <h3>RAJASTHAN TOURISM WEBSITE</h3>
+        </div>
+
+        <!-- Student Details -->
+        <div class="info-container">
+            <table class="info-table">
+                <tr>
+                    <td class="label">TRAINEE NAME:</td>
+                    <td class="value">BEENU PRAJAPAT</td>
+                </tr>
+                <tr>
+                    <td class="label">TEACHER NAME:</td>
+                    <td class="value">URVASHI MAM</td>
+                </tr>
+                <tr>
+                    <td class="label">TRADE:</td>
+                    <td class="value">COPA-1</td>
+                </tr>
+                <tr>
+                    <td class="label">GROUP MEMBER:</td>
+                    <td class="value">REENA MARU</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- Signature Section -->
+        <div class="footer">
+            <div class="sig-box">
+                <div class="sig-line"></div>
+                <span>STUDENT SIGNATURE</span>
+            </div>
+            <div class="sig-box">
+                <div class="sig-line"></div>
+                <span>INSTRUCTOR SIGNATURE</span>
+            </div>
+        </div>
+
+        <div class="slogan">🚩 पधारो म्हारे देश - RANGEELO RAJASTHAN 🚩</div>
+    </div>
+
+</body>
+</html>
